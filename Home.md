@@ -20,7 +20,7 @@ pip install customtkinter openpyxl selenium pillow webbrowers
 
 ---
 
-## 3. Installation
+## 3. Installation for Contribution
 1. **Install Python 3.7+** from [[python.org](https://www.python.org/)](https://www.python.org/).  
 2. **Install Chrome** (latest version).  
 3. **Clone the repository**:
@@ -33,6 +33,20 @@ pip install customtkinter openpyxl selenium pillow webbrowers
    ```
 
 ---
+
+## 3.1 Installation for Use
+ Installing via PowerShell
+To install and run Result Sync directly from GitHub Releases:
+1. 	Open PowerShell
+      • 	Press `win + R` , type `powershell` , and hit Enter.
+2. 	Paste the following command into PowerShell and press Enter:
+       ```bash
+       cd $env:USERPROFILE\Downloads; Invoke-WebRequest -Uri "https://github.com/raju-07/Result-Sync/releases/latest/download/ResultSync.exe" -OutFile "ResultSync.exe"; .\ResultSync.exe
+       ```
+3. This will:
+ - Change directory to your Downloads folder
+ - Download the latest release of ResultSync.exe
+ - Automatically run the application
 
 ## 4. Preparing Input
 - Create an Excel file (`.xlsx`) with the following structure:  
@@ -77,7 +91,7 @@ python Result-Sync/ResultSync.py
 
 5. **Start** → Scraping begins, progress bar updates in real time.  
 <img width="600" height="380" alt="press start" src="https://github.com/user-attachments/assets/5e1479a5-f897-4640-aa92-ea849ca3f4ac" />
-
+- Wait 5 seconds to let the magic happen
 6. **Completion** → A formatted Excel file with results is generated at the output path.  
 <img width="322" height="96" alt="save dir" src="https://github.com/user-attachments/assets/7c0ab76f-ba55-47f2-b5bd-38d92dad880e" />
 
@@ -109,8 +123,3 @@ python Result-Sync/ResultSync.py
 - ✅ Resume feature helps recover from interruptions.  
 
 
-***
-
-***
-
-***
